@@ -17,8 +17,9 @@ void main() {
         System.out.println("Установите версию приложения для iOS123 по ссылке" + " Установите облегченную версию приложения для IOS по ссылке");
     } else if (clientDeviceYear >= 2015 && clientOS12 == 1) {
         System.out.println("Установите версию приложения для Android123 по ссылке");
-    } else
+    } else {
         System.out.println("Установите версию приложения для iOS123 по ссылке");
+    }
     //Задание №3
     short year = 2024;
     short startYear = 1584;
