@@ -2,20 +2,20 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
 // Задание №1
-    boolean clientOS = true;
-    if (clientOS) {
+    byte clientOS = 1;
+    if (clientOS == 1) {
         System.out.println("Установите версию приложения для Android по ссылке");
     } else {
         System.out.println("Установите версию приложения для iOS по ссылке");
     }
     //Задание №2
-    boolean clientOS12 = false;
-    short clientDeviceYear2 = 2014;
-    if (clientDeviceYear2 < 2015 && clientOS12 == true) {
+    byte clientOS12 = 1;
+    short clientDeviceYear = 2014;
+    if (clientDeviceYear < 2015 && clientOS12 == 1) {
         System.out.println("Установите версию приложения для Android123 по ссылке" + " Установите облегченную версию приложения для Android по ссылке");
-    } else if (clientDeviceYear2 < 2015 && clientOS12 == false) {
+    } else if (clientDeviceYear < 2015 && clientOS12 != 1) {
         System.out.println("Установите версию приложения для iOS123 по ссылке" + " Установите облегченную версию приложения для IOS по ссылке");
-    } else if (clientDeviceYear2 >= 2015 && clientOS12 == true) {
+    } else if (clientDeviceYear >= 2015 && clientOS12 == 1) {
         System.out.println("Установите версию приложения для Android123 по ссылке");
     } else
         System.out.println("Установите версию приложения для iOS123 по ссылке");
@@ -25,7 +25,7 @@ void main() {
     int everyFourthYear = year % 4;
     int everyFourHundredthYear = year % 400;
     int everyHundredthYear = year % 100;
-    if (everyFourthYear == 0 && everyFourHundredthYear == 0 && everyHundredthYear != 0){
+    if (everyFourthYear == 0 || everyFourHundredthYear == 0 && everyHundredthYear != 0 && year >= startYear) {
         System.out.println(year + " год является високосным");
     } else {
         System.out.println(year + " год не является високосным");
